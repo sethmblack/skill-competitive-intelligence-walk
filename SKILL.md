@@ -1,10 +1,9 @@
 ---
 name: competitive-intelligence-walk
-description: Systematically learn from competitors by observing what they do *better*
-  than you, not their weaknesses.
+description: Systematically learn from competitors by observing what they do *better* than you, not their weaknesses.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - competitive-intelligence-walk
